@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.env/
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Output and model artifacts
+outputs/
+*.joblib
+*.pkl
+
+# IDEs
+.vscode/
+.idea/
+
+# Database files
+*.sqlite3
+
+# Environment files
+.env
